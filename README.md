@@ -58,8 +58,16 @@
 ### 🧩 TryHackMe
 <p align="center">
   <a href="https://tryhackme.com/p/pullikhushi32">
-    <img src="https://tryhackme-badges.s3.amazonaws.com/pullikhushi32.png" alt="TryHackMe badge" />
+    <img src="https://img.shields.io/badge/Ranking-Top_15%25-212C42?logo=tryhackme&logoColor=white" />
+    <img src="https://img.shields.io/badge/Badges-8-212C42?logo=tryhackme&logoColor=white" />
+    <img src="https://img.shields.io/badge/Best_Streak-150_days-212C42?logo=tryhackme&logoColor=white" />
   </a>
+</p>
+<p align="center">
+  <a href="https://tryhackme.com/pullikhushi32/badges/world-wide-web"><img src="https://img.shields.io/badge/🏅_World_Wide_Web-1a2332" /></a>
+  <a href="https://tryhackme.com/pullikhushi32/badges/3-million-legend"><img src="https://img.shields.io/badge/🏅_3_Million_Legend-1a2332" /></a>
+  <a href="https://tryhackme.com/pullikhushi32/badges/90-day-streak"><img src="https://img.shields.io/badge/🔥_90_Day_Streak-1a2332" /></a>
+  <a href="https://tryhackme.com/pullikhushi32/badges/first-4-rooms"><img src="https://img.shields.io/badge/🏅_First_Four-1a2332" /></a>
 </p>
 
 ### 📝 Latest Activity

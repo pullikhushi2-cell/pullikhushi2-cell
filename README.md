@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Khushi 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2A8&center=true&vCenter=true&width=600&lines=Aspiring+SOC+%2F+Cybersecurity+Analyst;BSc+IT+Graduate+%7C+CGPA+9.35;Building+security+tools+in+Python;Learning+something+new+every+day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2A8&center=true&vCenter=true&width=600&lines=Aspiring+SOC+Analyst+%7C+Blue+Team;Splunk+%C2%B7+SIEM+%C2%B7+Incident+Triage;BSc+IT+Graduate+%7C+CGPA+9.35;Building+security+tools+in+Python" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -14,18 +14,25 @@
 ---
 
 ### 🔐 About me
-- 🛡️ Cybersecurity Intern at Sanji Solutions LLP
-- 🎯 Targeting entry-level **SOC Analyst** roles
-- 🧪 Hands-on practice on TryHackMe
+- 🎯 Targeting **SOC Analyst** roles (Blue Team, SIEM, incident triage)
+- 🛡️ Cybersecurity Intern at Sanji Solutions LLP (Jun – Sep 2026): Splunk log analysis, KYC/AML tools
+- 🧪 TryHackMe: Top 15% globally, 8 badges, 150-day best streak
 - 🐍 Building Python security tools and publishing them here
+- ⚡ Immediate joiner
 
 ### 🛠️ Tech & Skills
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?logo=splunk&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C00000)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
 
 ### 🚀 Featured Projects
 | Project | What it does |
